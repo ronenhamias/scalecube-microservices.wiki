@@ -26,15 +26,26 @@ POST /account/users/register
 ```
 
 
-### searchUser
-### createOrganization
-### getUserOrganizationsMembership
-### getOrganization
-### deleteOrganization
-### updateOrganization
-### getOrganizationMembers
-### inviteMember
-### kickoutMember
-### leaveOrganization
-### addOrganizationApiKey
-### deleteOrganizationApiKey
+### Search User
+
+### Create Organization
+
+### Get User Organizations Membership
+
+### Get Organization
+
+### Delete Organization
+
+### Update Organization
+
+### Get Organization Members
+
+### Invite Member
+
+### Kick-out Member
+
+### Leave Organization
+
+### Add Organization ApiKey
+
+### Delete Organization ApiKey
