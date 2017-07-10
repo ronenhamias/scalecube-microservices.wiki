@@ -1,8 +1,8 @@
 ### Register User 
-**HTTP-1.1 Request**:
-POST /account/users/register 
-<br>**Content-Type** : application/json</br>
-
+**Request**:
+```
+POST /account/users/register
+``` 
 ```javascript
 {
   origin:"google", 
@@ -10,7 +10,7 @@ POST /account/users/register
 }
 ```
 
-**HTTP-1.1 Response**:
+**Response**:
 ```javascript
 {
   "id":"<xxxxxxxxxxxxxxxxxx>",
