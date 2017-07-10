@@ -29,8 +29,22 @@ POST /account/users/token/login
 ```
 
 
-### Search User
+### Search User 
+**Request**:
+```
+POST /account/users/search
+``` 
+```javascript
+{
+  "fullNameOrEmail":"<part of name or email query>",
+  "token":{
+    "origin":"google",
+    "token":<google_token_id>
+  }
+}
+```
 
+**Response**: ```Status: 200 OK```
 ```javascript
 {
   "users":[
@@ -50,6 +64,22 @@ POST /account/users/token/login
 ```
 
 ### Create Organization
+**Request**:
+```
+POST /account/organization/create
+``` 
+```
+{
+   "name":"my-org",
+   "email":"my.org@email.com",
+   "token":{
+      "origin":"google",
+      "token":<google_token_id>
+   }
+}
+```
+
+**Response**: ```Status: 200 OK```
 ```javascript
 {
   "apiKeys":[],
@@ -58,8 +88,25 @@ POST /account/users/token/login
   "email":"test@email.com",
   "ownerId":"107014542032303883606"
 }
+
+
 ```
 ### Add Organization ApiKey
+```
+POST /account/organization/api-key/add
+``` 
+```
+{
+  "organizationId":"xxxxxxxxxxxxx",
+  "token":{
+     "origin":"google",
+     "token":<google_token_id>
+  },
+  "apiKeyName":"my-read-only",
+  "claims":{"permissions-level":"read"}
+}
+```
+
 ```javascript
 {
   "apiKeys":[{
