@@ -1,7 +1,10 @@
-### Register User 
+### Token Login
+Token login is used as the first call to the account service after user has acquired OAuth token with the authentication service for example google token. it can also be used for Getting information about the currently OAuth authenticated user.
+to become a known account user must call this API.
+
 **Request**:
 ```
-POST /account/users/register
+POST /account/users/token/login
 ``` 
 ```javascript
 {
@@ -10,7 +13,7 @@ POST /account/users/register
 }
 ```
 
-**Response**:
+**Response**: ```Status: 200 OK```
 ```javascript
 {
   "id":"<xxxxxxxxxxxxxxxxxx>",
