@@ -1,0 +1,33 @@
+### Get Organization Members
+```
+POST /account/organization/members/get 
+```
+```javascript
+{
+    "organizationId":org.id,
+    "token":{
+	"origin":"google",
+	"token":id_token
+    }
+}
+```
+
+```javascript
+{  
+  "members":[{
+     "user":{
+      "id":"107014542045553888606",
+      "email":"user.name@gmail.com",
+      "emailVerified":true,
+      "name":"User Name",
+      "pictureUrl":"https://lh3.googleusercontent.com/xxxxxxx/photo.jpg",
+      "locale":"en",
+      "familyName":"Nachmias",
+      "givenName":"Ronen",
+      "claims":null
+    },
+    "role":"owner"
+  }]
+}
+```
+-------------------------------------------------------------------------------------------------
