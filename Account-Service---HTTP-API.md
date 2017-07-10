@@ -134,3 +134,8 @@ POST /account/users/token/login
 
 
 ### Delete Organization ApiKey
+
+# Errors:
+```
+{"message":"InvalidAuthenticationToken"}
+```
