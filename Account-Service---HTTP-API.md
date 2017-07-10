@@ -1,34 +1,4 @@
 
-### Add Organization ApiKey
-```
-POST /account/organization/api-key/add
-``` 
-```
-{
-  "organizationId":"xxxxxxxxxxxxx",
-  "token":{
-     "origin":"google",
-     "token":<google_token_id>
-  },
-  "apiKeyName":"my-read-only",
-  "claims":{"permissions-level":"read"}
-}
-```
-
-```javascript
-{
-  "apiKeys":[{
-    "name":"my-read-only",
-    "claims":{"permissions-level":"read"},
-    "key":"eyJhbGciOi.......coLKzGG7yh9deAPUAL1w"
-  }],
-  "id":"ORG-F5F2368AD9DC827E6287",
-  "name":"test-org",
-  "email":"test@email.com",
-  "ownerId":"107014542032303883606"
-}
-```
--------------------------------------------------------------------------------------------------
 
 ### Get User Organizations Membership
 ```javascript
