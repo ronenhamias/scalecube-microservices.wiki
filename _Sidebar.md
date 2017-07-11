@@ -13,5 +13,6 @@
  * [Update Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Update-Organization)
  * [Get Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Get-Organization-Details)
  * [Add API Key](https://github.com/scalecube/scalecube-configuration/wiki/Account-Add-Organization-ApiKey)
+ * [Delete API Key](https://github.com/scalecube/scalecube-configuration/wiki/Delete-ApiKey)
  * [Organization Members](https://github.com/scalecube/scalecube-configuration/wiki/Account-Organization-Members)
  * [Leave Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Leave-Organization)
