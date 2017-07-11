@@ -14,6 +14,7 @@ POST /account/organization/members/invite
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```
 {"message":"Cannot complete request, target-organization or target-user was not found."}
 ```
