@@ -12,6 +12,7 @@ POST /account/organization/delete
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```javascript
 {     
      "deleted":true,
