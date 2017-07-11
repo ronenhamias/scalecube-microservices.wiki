@@ -14,6 +14,7 @@ POST /account/organization/api-key/add
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```javascript
 {
   "apiKeys":[{
