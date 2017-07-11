@@ -1,4 +1,6 @@
 ### Get Organization
+
+**Request**:
 ```
 POST /account/organization/get 
 ```
