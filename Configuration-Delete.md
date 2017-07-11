@@ -10,7 +10,7 @@ POST /configuration/delete
 	"token":  <api-key issued by the organization>
     },
     "collection":"<your collection name>",
-    "key":"<your object key>"
+    "key":"<your json object key>"
 }
 ```
 
