@@ -1,7 +1,7 @@
 ### Save Configuration 
 **Request**:
 ```
-POST /account/users/search
+POST /configuration/save
 ``` 
 ```javascript
 {}
