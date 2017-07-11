@@ -18,3 +18,10 @@
  * [Leave Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Leave-Organization)
  * [Invite Member](https://github.com/scalecube/scalecube-configuration/wiki/Invite-Member)
  * [Kick-out Member](https://github.com/scalecube/scalecube-configuration/wiki/Kick-out-Member)
+
+---
+### Configuration
+ * [Fetch](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Fetch)
+ * [Delete](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Delete)
+ * [save](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Save)
+ * [list entries](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Entries-List) 
