@@ -1,4 +1,6 @@
 ### Get User Organizations Membership
+
+**Request**:
 ```
 POST /account/organization/membership 
 ```
