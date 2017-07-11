@@ -12,6 +12,7 @@ POST /account/organization/get
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```javascript
 { 
   "apiKeys":[{
