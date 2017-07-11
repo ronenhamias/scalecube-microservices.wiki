@@ -23,5 +23,5 @@
 ### Configuration
  * [Fetch](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Fetch)
  * [Delete](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Delete)
- * [save](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Save)
- * [list entries](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Entries-List) 
+ * [Save](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Save)
+ * [List entries](https://github.com/scalecube/scalecube-configuration/wiki/Configuration-Entries-List) 
