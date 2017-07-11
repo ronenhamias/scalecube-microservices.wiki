@@ -1,8 +1,9 @@
 ### Kick-out Member from my Organization
+
+**Request**:
 ```
 POST /account/organization/members/invite
 ```
-
 ```javascript
 {
     "organizationId":"ORG-103521132189849432817",
