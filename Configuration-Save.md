@@ -10,7 +10,7 @@ POST /configuration/save
 	"token":  <api-key issued by the organization>
     },
     "collection":"<your collection name>",
-    "key":"<your api key>",
+    "key":"<your object key>",
     "value":{....your json object....}
 }
 ```
