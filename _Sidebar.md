@@ -14,3 +14,4 @@
  * [Get Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Get-Organization-Details)
  * [Add API Key](https://github.com/scalecube/scalecube-configuration/wiki/Account-Add-Organization-ApiKey)
  * [Organization Members](https://github.com/scalecube/scalecube-configuration/wiki/Account-Organization-Members)
+ * [Leave Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Leave-Organization)
