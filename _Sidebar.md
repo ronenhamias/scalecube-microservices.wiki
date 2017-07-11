@@ -16,3 +16,5 @@
  * [Delete API Key](https://github.com/scalecube/scalecube-configuration/wiki/Delete-ApiKey)
  * [Organization Members](https://github.com/scalecube/scalecube-configuration/wiki/Account-Organization-Members)
  * [Leave Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Leave-Organization)
+ * [Invite Member](https://github.com/scalecube/scalecube-configuration/wiki/Invite-Member)
+ * [Kick-out Member](https://github.com/scalecube/scalecube-configuration/wiki/Kick-out-Member)
