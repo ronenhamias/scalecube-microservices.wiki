@@ -13,6 +13,7 @@ POST /account/organization/api-key/delete
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```javascript
 {
   "apiKeys":[{
