@@ -1,2 +1,10 @@
+* User
+  * [Search User](https://github.com/scalecube/scalecube-configuration/wiki/Account-Search-User)
+  * [Token Login](https://github.com/scalecube/scalecube-configuration/wiki/Account-Token-Login)
+  * [User Membership](https://github.com/scalecube/scalecube-configuration/wiki/Account-User-Membership)
 * Account
   * [Create Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Create-Organization)
+  * [Delete Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Delete-Organization)
+  * [Get Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Get-Organization-Details)
+  * [Add API Key](https://github.com/scalecube/scalecube-configuration/wiki/Account-Add-Organization-ApiKey)
+  * [Organization Members](https://github.com/scalecube/scalecube-configuration/wiki/Account-Organization-Members)
