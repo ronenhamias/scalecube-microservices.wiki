@@ -13,6 +13,7 @@ POST /account/organization/members/leave"
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```
 {}
 ```
