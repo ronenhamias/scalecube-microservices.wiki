@@ -10,7 +10,7 @@ POST /configuration/fetch
 	"token":  <api-key issued by the organization>
     },
     "collection":"<your collection name>",
-    "key":"<your api key>"
+    "key":"<your json object key>"
 }
 ```
 
