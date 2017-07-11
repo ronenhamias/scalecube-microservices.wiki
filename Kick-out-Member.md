@@ -5,7 +5,7 @@ POST /account/organization/members/invite
 
 ```javascript
 {
-    "organizationId":org.id,
+    "organizationId":"ORG-103521132189849432817",
     "userId":"103501112189849432817",
     "token":{
         "origin":"google",
