@@ -12,6 +12,7 @@ POST /account/organization/members/get
 }
 ```
 
+**Response**: ```Status: 200 OK```
 ```javascript
 {  
   "members":[{
