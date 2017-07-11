@@ -1,11 +1,13 @@
 ### HTTP API (v1)
-* User
------------
+
+---
+User
  * [Search User](https://github.com/scalecube/scalecube-configuration/wiki/Account-Search-User)
  * [Token Login](https://github.com/scalecube/scalecube-configuration/wiki/Account-Token-Login)
  * [User Membership](https://github.com/scalecube/scalecube-configuration/wiki/Account-User-Membership)
-* Account
-------------
+
+---
+Account
  * [Create Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Create-Organization)
  * [Delete Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Delete-Organization)
  * [Get Organization](https://github.com/scalecube/scalecube-configuration/wiki/Account-Get-Organization-Details)
