@@ -1,4 +1,6 @@
 ### Invite Member to my Organization
+
+**Request**:
 ```
 POST /account/organization/members/invite
 ```
