@@ -1,7 +1,7 @@
 ### Fetch Configuration 
 **Request**:
 ```
-POST /configuration/
+POST /configuration/fetch
 ``` 
 ```javascript
 {}
