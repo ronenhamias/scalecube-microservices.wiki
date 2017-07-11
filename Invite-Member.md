@@ -1,5 +1,20 @@
 ### Invite Member to my Organization
 ```
+POST /account/organization/members/invite
+```
+
+```javascript
+{
+    "organizationId":org.id,
+    "userId":"103501112189849432817",
+    "token":{
+        "origin":"google",
+	"token":<google_id_token>
+    }
+}
+```
+
+```
 {"message":"Cannot complete request, target-organization or target-user was not found."}
 ```
 -------------------------------------------------------------------------------------------------
