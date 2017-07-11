@@ -1,3 +1,4 @@
+### HTTP API (v1)
 * User
   * [Search User](https://github.com/scalecube/scalecube-configuration/wiki/Account-Search-User)
   * [Token Login](https://github.com/scalecube/scalecube-configuration/wiki/Account-Token-Login)
