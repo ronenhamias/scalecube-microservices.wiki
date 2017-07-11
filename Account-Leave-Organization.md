@@ -1,5 +1,6 @@
 ### Leave Organization
 
+**Request**:
 ```
 POST /account/organization/members/leave"
 ```
