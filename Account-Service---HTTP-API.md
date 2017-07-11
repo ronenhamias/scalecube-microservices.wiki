@@ -1,6 +1,3 @@
-
-### Update Organization
--------------------------------------------------------------------------------------------------
 ### Invite Member
 ```
 {"message":"Cannot complete request, target-organization or target-user was not found."}
@@ -11,9 +8,7 @@
 {"message":"Cannot complete request, target-organization or target-user was not found."}
 ```
 -------------------------------------------------------------------------------------------------
-### Leave Organization
 
--------------------------------------------------------------------------------------------------
 ### Delete Organization ApiKey
 -------------------------------------------------------------------------------------------------
 # Errors:
