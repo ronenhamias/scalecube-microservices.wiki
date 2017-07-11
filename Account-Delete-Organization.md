@@ -1,5 +1,6 @@
 ### Delete Organization
 
+**Request**:
 ```
 POST /account/organization/delete 
 ```
