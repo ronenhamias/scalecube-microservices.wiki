@@ -4,7 +4,13 @@
 POST /configuration/entries
 ``` 
 ```javascript
-{}
+{
+    "token":{
+        "origin": <organizationid>,
+	"token":  <api-key issued by the organization>
+    },
+    "collection":"<your collection name>"
+}
 ```
 
 **Response**: ```Status: 200 OK```
