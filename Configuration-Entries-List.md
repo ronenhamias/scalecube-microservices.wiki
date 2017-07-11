@@ -1,7 +1,7 @@
 ### Save Configuration 
 **Request**:
 ```
-POST /configuration/
+POST /configuration/entries
 ``` 
 ```javascript
 {}
