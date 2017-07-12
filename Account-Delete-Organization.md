@@ -1,5 +1,9 @@
 ### Delete Organization
+**Usecase**:
 
+As an organization owner  i want to delete my Organization. i am required to provide my Organization id.
+
+---
 **Request**:
 ```
 POST /account/organization/delete 
