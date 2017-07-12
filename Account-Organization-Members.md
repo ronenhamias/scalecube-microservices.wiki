@@ -1,12 +1,16 @@
 ### Get Organization Members
+**Usecase**:
 
+As an organization member i want to view the members of this organization. i am required to provide my Organization id.
+
+---
 **Request**:
 ```
 POST /account/organization/members/get 
 ```
 ```javascript
 {
-    "organizationId":org.id,
+    "organizationId":"ORG-77372816341728365",
     "token":{
 	"origin":"google",
 	"token":id_token
