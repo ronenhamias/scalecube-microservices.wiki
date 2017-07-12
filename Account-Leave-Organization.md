@@ -1,4 +1,9 @@
 ### Leave Organization
+**Usecase**:
+
+As an organization member i want to leave the Organization. i am required to provide the Organization id.
+
+---
 
 **Request**:
 ```
