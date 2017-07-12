@@ -1,5 +1,9 @@
 ### Invite Member to my Organization
+**Usecase**:
 
+As an organization owner i want to invite new known user to  my Organization. i am required to provide my Organization id and a known userId in the system.
+
+---
 **Request**:
 ```
 POST /account/organization/members/invite
