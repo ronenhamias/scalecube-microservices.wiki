@@ -1,4 +1,9 @@
 ### Delete Organization ApiKey
+**Usecase**:
+
+As an organization member i want to delete an api-key. i am required to provide the Organization id and name of the api-key.
+
+---
 
 **Request**:
 ```
