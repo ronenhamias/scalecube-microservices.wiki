@@ -1,5 +1,9 @@
 ### Get Organization
+**Usecase**:
 
+As an organization member i want to view the information about the Organization. i am required to provide the Organization id.
+
+---
 **Request**:
 ```
 POST /account/organization/get 
