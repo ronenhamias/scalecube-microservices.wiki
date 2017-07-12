@@ -1,4 +1,9 @@
 ### Update Organization
+**Usecase**:
+
+As an organization owner i want to update my Organization details. i am required to provide my Organization id name or email i wish to update.
+
+---
 **Request**:
 ```
 POST /account/organization/update
