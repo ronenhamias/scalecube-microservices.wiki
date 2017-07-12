@@ -1,4 +1,10 @@
 ### Create Organization
+
+**Usecase**:
+
+As a know user i want to create and manage my own Organization. i am required to provide my Organization name and email.
+
+---
 **Request**:
 ```
 POST /account/organization/create
