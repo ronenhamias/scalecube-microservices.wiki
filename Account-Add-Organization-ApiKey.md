@@ -1,5 +1,9 @@
 ### Add Organization ApiKey
+**Usecase**:
 
+As an organization member i want to add an organization ApiKey. i am required to provide the Organization id, apiKey name and permission level for the api-key
+
+---
 **Request**:
 ```
 POST /account/organization/api-key/add
