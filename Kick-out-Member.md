@@ -1,5 +1,9 @@
 ### Kick-out Member from my Organization
+**Usecase**:
 
+As an organization owner i want to kick-out a member from my Organization. i am required to provide my Organization id and the userId i with to kick-out.
+
+---
 **Request**:
 ```
 POST /account/organization/members/invite
