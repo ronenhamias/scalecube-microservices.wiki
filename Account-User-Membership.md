@@ -1,5 +1,11 @@
 ### Get User Organizations Membership
 
+**Usecase**:
+
+As a known user i wish to see details about the organizations i am member in and the ApiKeys managed by the Organization.
+
+---
+
 **Request**:
 ```
 POST /account/organization/membership 
