@@ -1,6 +1,11 @@
 ### Token Login
-Token login is used as the first call to the account service after user has acquired OAuth token with the authentication service for example google token. it can also be used for Getting information about the currently OAuth authenticated user.
+### Usecase:
+Token login is used as the first call to the account service after user has acquired OAuth token with the authentication service for example google token_id. it can also be used for Getting information about the currently OAuth authenticated user.
 to become a known account user must call this API.
+
+```
+NOTE: Token is required for every request in the system to identify the requester.
+```
 
 -------------------------------------------------------------------------------------------------
 
