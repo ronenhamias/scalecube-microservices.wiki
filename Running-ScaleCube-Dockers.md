@@ -39,3 +39,7 @@ run configuration gateway that joins the seed node and expose 8082 port:
 ```
 docker run  -e "SC_SEED_ADDRESS=172.17.0.3:4801" -p 8082:8081 -t ronenna/scalecube:scalecube-configuration-gateway-0.0.5-SNAPSHOT
 ```
+
+Run the example Web app main from your development environment:
+* io.scalecube.webapp.example.WebApplicationExample.main(args)
+* from your browser open http://localhost:8080
