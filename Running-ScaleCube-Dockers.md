@@ -1,0 +1,41 @@
+### Seed Node:
+run a redis instance:
+```
+docker run -t redis
+```
+
+run a seed node:
+```
+docker run -t ronenna/scalecube:scalecube-seed-0.0.5-SNAPSHOT
+```
+
+run a seed node that joins prev seed node:
+```
+docker run -e "SC_SEED_ADDRESS=172.17.0.3:4801" -t ronenna/scalecube:scalecube-seed-0.0.5-SNAPSHOT
+```
+
+
+
+### Running Microservices:
+run an account service that joins the seed node and connects to the redis ip:
+```
+docker run -e "SC_SEED_ADDRESS=172.17.0.3:4801" -e "REDIS_ADDRESS=redis://172.17.0.2:6379" -t ronenna/scalecube:scalecube-account-0.0.5-SNAPSHOT
+```
+
+run a configuration service that joins the seed node and connects to the redis ip:
+```
+docker run -e "SC_SEED_ADDRESS=172.17.0.3:4801" -e "REDIS_ADDRESS=redis://172.17.0.2:6379" -t ronenna/scalecube:scalecube-configuration-0.0.5-SNAPSHOT
+```
+
+
+
+### Running Gateways:
+run account gateway that joins the seed node and expose 8081 port:
+```
+docker run  -e "SC_SEED_ADDRESS=172.17.0.3:4801" -p 8081:8081 -t ronenna/scalecube:scalecube-account-gateway-0.0.5-SNAPSHOT
+```
+
+run configuration gateway that joins the seed node and expose 8082 port:
+```
+docker run  -e "SC_SEED_ADDRESS=172.17.0.3:4801" -p 8082:8081 -t ronenna/scalecube:scalecube-configuration-gateway-0.0.5-SNAPSHOT
+```
