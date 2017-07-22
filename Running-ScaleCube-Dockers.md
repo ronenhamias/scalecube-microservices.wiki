@@ -33,7 +33,7 @@ you may find ScaleCube docker images here: [Docker repository: Tags](https://clo
 ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
 ![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
 
-# Deployment Examples
+# Deployment Guidelines
 
 when coming to deploy ScaleCube dockers there are many flexible possible configuration of deployments and you should consider the best case for your relevant environment (development, testing, production) based on the required scale. 
 
