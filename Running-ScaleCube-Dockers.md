@@ -46,8 +46,8 @@ when any scalecube docker container is starting it first needs to join the clust
 Scalebue cluster members are constantly tracking the service instances in the cluster and will know to route requests based on their availability when new service instance appears/disappears in the membership group it will automatically get into play or excluded from the routes. (read more about [scalecube cluster](http://scalecube.io/cluster.html)).
 due to this behavior with scalecube you gain more flexibility when deploying a cluster and more control selecting service instances and endpoints and scaling specific service or entire stack independently.
 
-### SEED container
-Seed container is used to establish a cluster membership as well known entry point to any cluster members wish to join the cluster.When a new member is started it sends to all seed nodes SYNC message in order to synchronize membership tables until one of them answers, if all failed to answer it is decided that this member is the first member in the cluster.
+### Seed Docker Container
+Seed container is used to establish a cluster membership as well known entry point to any cluster members wish to join the cluster. When a new member is started it sends to all seed nodes SYNC message in order to synchronize membership tables until one of them answers, if all failed to answer it is decided that this member is the first member in the cluster.
 
 It is possible to configure any node as a seed member in order to join the cluster, but it is recommended to configure nodes with most probability for maximum up-time so in such case cluster can be restored from network partitioning through SYNC messages with seed members (e.g. API Gateways can serve as a seed members of the cluster or dedicated seed members).
 
