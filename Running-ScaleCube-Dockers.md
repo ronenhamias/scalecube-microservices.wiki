@@ -1,11 +1,15 @@
 # ARCHITECTURE:
-## Docker Deployment Option 1:
+## Docker Deployment Option 1: Full Scale Deployment
 
 ![image](https://user-images.githubusercontent.com/1706296/28489666-6f35097a-6ed0-11e7-8b2a-291c45a586f0.png)
 
-## Docker Deployment Option 2:
+## Docker Deployment Option 2: All in one docker
 
 ![image](https://user-images.githubusercontent.com/1706296/28489573-a817e9c6-6ece-11e7-828c-7f315210661e.png)
+
+## Docker Deployment Option 3: All in one docker without seed.
+
+![image](https://user-images.githubusercontent.com/1706296/28489714-e094a818-6ed1-11e7-8679-23773fd0cd64.png)
 
 # RUNNING DOCKERS:
 
