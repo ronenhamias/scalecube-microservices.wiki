@@ -64,6 +64,7 @@ since the api gateway is also a scalecube cluster member its on one hand communi
 that means it is aware of any failures and changes of cluster status. the api gateway is responsible to decide what API to expose to clients and to govern the service requests while they trying to access the microservices cluster.
 
 **Dockers:**
+
 ![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
   scalecube-configuration-gateway-[version]
 
@@ -74,6 +75,7 @@ that means it is aware of any failures and changes of cluster status. the api ga
 **Account service**: implements the account service API and uses redis as persistence storage. 
 
 **Dockers:**
+
 ![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
   scalecube-account-[version]
 
