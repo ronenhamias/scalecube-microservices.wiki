@@ -47,10 +47,12 @@ Scalebue cluster members are constantly tracking the service instances in the cl
 due to this behavior with scalecube you gain more flexibility when deploying a cluster and more control selecting service instances and endpoints and scaling specific service or entire stack independently.
 
 ### API Gateway:
-An API gateway is a cluster member that expose service API outside of the docker engine. its role is to route service requests within a membership group. it might be a specific service in a group or all services in a group.
+The API gateway abstract the dynamic behavior and complexity of microservices and Docker containers from the clients and consumers - it is the bridge between the internal cluster and services architecture that provides simple and clear api expected by clients.
+ 
+An API gateway is a cluster member that expose service API outside of the docker engine. this is where client specific protocol (example REST/API) is translated to scalecube service requests. its role is to route service requests within a membership group. it might be a specific service in a group or all services in a group.
 since the api gateway is also a scalecube cluster member its on one hand communicate the service protocol and also a member of the cluster and aware on the cluster membership status at all times.
 that means it is aware of any failures and changes of cluster status. the api gateway is responsible to decide what API to expose to clients and to govern the service requests while they trying to access the microservices cluster.
-
+ 
 ## Docker Deployment Option 1: Full Scale Deployment
 
 ![image](https://user-images.githubusercontent.com/1706296/28489904-88673a0c-6ed6-11e7-99b1-157f6e7b5275.png)
