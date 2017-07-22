@@ -1,4 +1,7 @@
 # ARCHITECTURE:
+## Sequance diagram:
+
+![image](https://user-images.githubusercontent.com/1706296/28491291-62fa53e6-6ef7-11e7-8c99-9d30114fdd24.png)
 
 ## Scalecube Docker packages:
 
