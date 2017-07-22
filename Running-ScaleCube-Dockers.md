@@ -1,5 +1,13 @@
+# ARCHITECTURE:
+## Docker Deployment Option 1:
+
+![image](https://user-images.githubusercontent.com/1706296/28489642-dff15a66-6ecf-11e7-8acd-1afc4cce8ec1.png)
+
+## Docker Deployment Option 2:
 
 ![image](https://user-images.githubusercontent.com/1706296/28489573-a817e9c6-6ece-11e7-828c-7f315210661e.png)
+
+# RUNNING DOCKERS:
 
 ### Seed Node:
 run a redis instance:
