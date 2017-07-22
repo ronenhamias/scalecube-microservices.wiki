@@ -1,7 +1,7 @@
 # ARCHITECTURE:
 ## Docker Deployment Option 1:
 
-![image](https://user-images.githubusercontent.com/1706296/28489642-dff15a66-6ecf-11e7-8acd-1afc4cce8ec1.png)
+![image](https://user-images.githubusercontent.com/1706296/28489666-6f35097a-6ed0-11e7-8b2a-291c45a586f0.png)
 
 ## Docker Deployment Option 2:
 
