@@ -10,19 +10,17 @@ Scalecube Docker packages:
 * scalecube-gateway-all-[version].....................99 MB
 
 
-
-
 ## Docker Deployment Option 1: Full Scale Deployment
 
-![image](https://user-images.githubusercontent.com/1706296/28489666-6f35097a-6ed0-11e7-8b2a-291c45a586f0.png)
+![image](https://user-images.githubusercontent.com/1706296/28489850-82d33f38-6ed5-11e7-8626-a8bea46d780e.png)
 
 ## Docker Deployment Option 2: All in one docker
 
-![image](https://user-images.githubusercontent.com/1706296/28489573-a817e9c6-6ece-11e7-828c-7f315210661e.png)
+![image](https://user-images.githubusercontent.com/1706296/28489859-a499b372-6ed5-11e7-85df-896f69430ba9.png)
 
 ## Docker Deployment Option 3: All in one docker without seed.
 
-![image](https://user-images.githubusercontent.com/1706296/28489714-e094a818-6ed1-11e7-8679-23773fd0cd64.png)
+![image](https://user-images.githubusercontent.com/1706296/28489864-bad59ed0-6ed5-11e7-9aa0-ae20da40a15b.png)
 
 # RUNNING DOCKERS:
 
