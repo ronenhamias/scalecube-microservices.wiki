@@ -61,8 +61,9 @@ since the api gateway is also a scalecube cluster member its on one hand communi
 that means it is aware of any failures and changes of cluster status. the api gateway is responsible to decide what API to expose to clients and to govern the service requests while they trying to access the microservices cluster.
 
 ### Micro-services:
-Account service: implements the account service API and uses redis as persistence storage. 
-Configuration service: implements the configuration API and uses redis as persistence storage.
+**Account service**: implements the account service API and uses redis as persistence storage. 
+
+**Configuration service**: implements the configuration API and uses redis as persistence storage.
 
 ## Docker Deployment Option 1: Full Scale Deployment
 
