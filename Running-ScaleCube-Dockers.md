@@ -53,9 +53,18 @@ It is possible to configure any node as a seed member in order to join the clust
 
 The seed nodes can be started in any order and it is not necessary to have all/or any seed nodes running, but when initially starting a cluster, the cluster will be initialized only when one or more seed-nodes will become initialized else no other node can join the cluster and nodes can only see themselves. Note that you can only join to an existing cluster member, which means that for bootstrapping some node must join itself, and then the following nodes could join them to make up a cluster.
 
+![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
+  scalecube-seed-[version]
+
 ### API Gateway:
 The API gateway abstract the dynamic behavior and complexity of microservices and Docker containers from the clients and consumers - it is the bridge between the internal cluster/services architecture-complexity and the client preferred protocols.
- 
+
+![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
+  scalecube-configuration-gateway-[version]
+
+![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
+  scalecube-account-gateway-[version]
+
 An API gateway is a cluster member that expose service API outside of the docker engine. this is where client specific protocol (example REST/API) is translated to scalecube service requests. its role is to route service requests within a membership group. it might be a specific service in a group or all services in a group.
 since the api gateway is also a scalecube cluster member its on one hand communicate the service protocol and also a member of the cluster and aware on the cluster membership status at all times.
 that means it is aware of any failures and changes of cluster status. the api gateway is responsible to decide what API to expose to clients and to govern the service requests while they trying to access the microservices cluster.
@@ -63,7 +72,14 @@ that means it is aware of any failures and changes of cluster status. the api ga
 ### Micro-services:
 **Account service**: implements the account service API and uses redis as persistence storage. 
 
+![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
+  scalecube-account-[version]
+
+
 **Configuration service**: implements the configuration API and uses redis as persistence storage.
+
+![image](https://user-images.githubusercontent.com/1706296/28489979-4ba2ea7e-6ed8-11e7-9f04-27e0dcb4d82a.png)
+  scalecube-configuration-[version]
 
 ## Docker Deployment Option 1: Full Scale Deployment
 
