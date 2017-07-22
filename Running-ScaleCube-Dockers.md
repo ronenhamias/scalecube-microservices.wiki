@@ -12,6 +12,8 @@ Scalecube Docker packages:
 
 ## Docker Deployment Option 1: Full Scale Deployment
 
+![image](https://user-images.githubusercontent.com/1706296/28489904-88673a0c-6ed6-11e7-99b1-157f6e7b5275.png)
+
 ![image](https://user-images.githubusercontent.com/1706296/28489850-82d33f38-6ed5-11e7-8626-a8bea46d780e.png)
 
 ## Docker Deployment Option 2: All in one docker
