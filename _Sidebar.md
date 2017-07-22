@@ -1,5 +1,5 @@
 ### DOCKER
- * [ScaleCube Dockers](https://github.com/scalecube/scalecube-configuration/wiki/Running-ScaleCube-Dockers)
+ * [ScaleCube Dockers](https://github.com/scalecube/scalecube-configuration/wiki/ScaleCube-Microservices---Dockers)
 ---
 ### HTTP API (v1)
 
