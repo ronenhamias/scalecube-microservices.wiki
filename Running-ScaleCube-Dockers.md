@@ -2,12 +2,18 @@
 
 Scalecube Docker packages:
 
-* scalecube-seed-[version]...................................82 MB
-* scalecube-account-[version].............................85 MB
-* scalecube-account-[version].............................97 MB
-* scalecube-configuration-[version]..................82 MB
-* scalecube-configuration-gateway-[version].97 MB
-* scalecube-gateway-all-[version].....................99 MB
+* ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+scalecube-seed-[version]...................................82 MB
+* ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+scalecube-account-[version].............................85 MB
+* ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+ scalecube-account-[version].............................97 MB
+* ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+scalecube-configuration-[version]..................82 MB
+* ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+scalecube-configuration-gateway-[version].97 MB
+* ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+scalecube-gateway-all-[version].....................99 MB
 
 
 ## Docker Deployment Option 1: Full Scale Deployment
