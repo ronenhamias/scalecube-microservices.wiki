@@ -3,16 +3,22 @@
 Scalecube Docker packages:
 
 * ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
 scalecube-seed-[version]...................................82 MB
 * ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
 scalecube-account-[version].............................85 MB
 * ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
  scalecube-account-[version].............................97 MB
 * ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
 scalecube-configuration-[version]..................82 MB
 * ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
 scalecube-configuration-gateway-[version].97 MB
 * ![image](https://user-images.githubusercontent.com/1706296/28489934-12042612-6ed7-11e7-8b71-440d79533e31.png)
+![image](https://user-images.githubusercontent.com/1706296/28489955-c28b8a98-6ed7-11e7-82a3-81b9d2bcfc53.png)
 scalecube-gateway-all-[version].....................99 MB
 
 
