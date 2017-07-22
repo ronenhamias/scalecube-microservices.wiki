@@ -39,10 +39,17 @@ when coming to deploy ScaleCube dockers there are many flexible possible configu
 
 the pictures bellow shows that its really does not matter where you deploy what service. its purely matter of configuration. using swarm enables the simplification of orchestrating the docker containers over hosts.
 
-ScaleCube Cluster and service registry will create an overlay network for the services as long they have network access to remote hosts and are able to communicate. here comes swarm NAT to play.
+ScaleCube Cluster and service registry will create an group membership for the services as long they have network access to remote hosts and are able to communicate. here comes swarm NAT to play.
 
 when any scalecube docker container is starting it first needs to join the cluster using seed nodes make the cluster more predictable as their sole role is to form the cluster and less subject for versioning and upgrades. but in-fact any docker can serve as seed node and any service can join the cluster via any node.
 
+Scalebue cluster members are constantly tracking the service instances in the cluster and will know to route requests based on their availability when new service instance appears/disappears in the membership group it will automatically get into play or excluded from the routes. (read more about [scalecube cluster](http://scalecube.io/cluster.html)).
+due to this behavior with scalecube you gain more flexibility when deploying a cluster and more control selecting service instances and endpoints and scaling specific service or entire stack independently.
+
+### API Gateway:
+An API gateway is a cluster member that expose service API outside of the docker engine. its role is to route service requests within a membership group. it might be a specific service in a group or all services in a group.
+since the api gateway is also a scalecube cluster member its on one hand communicate the service protocol and also a member of the cluster and aware on the cluster membership status at all times.
+that means it is aware of any failures and changes of cluster status. the api gateway is responsible to decide what API to expose to clients and to govern the service requests while they trying to access the microservices cluster.
 
 ## Docker Deployment Option 1: Full Scale Deployment
 
