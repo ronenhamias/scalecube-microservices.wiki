@@ -2,12 +2,12 @@
 
 Scalecube Docker packages:
 
-* scalecube-seed-<version>........................82 MB
-* scalecube-account-<version>.....................85 MB
-* scalecube-account-<version>.....................97 MB
-* scalecube-configuration-<version>...............82 MB
-* scalecube-configuration-gateway-<version>.......97 MB
-* scalecube-gateway-all-<version>.................99 MB
+* scalecube-seed-[version]...................................82 MB
+* scalecube-account-[version].............................85 MB
+* scalecube-account-[version].............................97 MB
+* scalecube-configuration-[version]..................82 MB
+* scalecube-configuration-gateway-[version].97 MB
+* scalecube-gateway-all-[version].....................99 MB
 
 
 
