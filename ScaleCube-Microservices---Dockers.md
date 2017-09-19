@@ -106,6 +106,9 @@ that means it is aware of any failures and changes of cluster status. the api ga
 ![image](https://user-images.githubusercontent.com/1706296/28489864-bad59ed0-6ed5-11e7-9aa0-ae20da40a15b.png)
 
 # RUNNING DOCKERS:
+Currently development is still at early stage and my be subject to changes:
+you may find current state dockers:
+[Microservices Tags at docker hub](https://hub.docker.com/r/scalecube/configuration/tags/)
 
 ### Seed Node:
 run a redis instance:
